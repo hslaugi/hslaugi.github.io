@@ -1030,6 +1030,22 @@
   @media(max-width:620px) { .news-scroll { max-height:330px; } .news-controls { align-items:flex-start; } }
   @media print { .news-scroll { max-height:none; overflow:visible; } .news-controls { display:none; } }
 
+  /* CV update (Dec 2026) */
+  .journey-exp-list .research-metrics { margin-top:10px; }
+  .research-note a { font-weight:700; }
+  .proj-grid-single { grid-template-columns:1fr; }
+  .proj-grid-single .proj-card { display:grid; grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr); gap:6px 22px; align-items:start; }
+  .proj-grid-single .project-thumb { grid-row:1 / span 4; height:100%; min-height:170px; margin-bottom:0; }
+  .proj-grid-single .proj-card.no-thumb { display:block; }
+  @media(max-width:620px) { .proj-grid-single .proj-card { display:block; } .proj-grid-single .project-thumb { height:150px; margin-bottom:12px; } }
+  .honors-heading { margin-top:28px; }
+  .honors-list { display:flex; flex-direction:column; }
+  .honors-row { display:grid; grid-template-columns:175px 1fr; gap:14px; padding:11px 0; border-bottom:1px solid var(--border); align-items:baseline; }
+  .honors-row:last-child { border-bottom:none; }
+  .honors-row .award-yr { color:var(--accent); }
+  .honors-row .award-name { font-size:14px; margin-bottom:0; }
+  @media(max-width:620px) { .honors-row { grid-template-columns:1fr; gap:2px; } }
+
 </style>
 </head>
 <body>
@@ -1071,7 +1087,7 @@
 </div>
 <h1 class="sb-name">Hemshankar Laugi</h1>
 <p class="sb-role">Honors B.S. Biomedical Engineering<br/>University of Texas at Arlington</p>
-<span class="sb-gpa">GPA 3.96  ·  Expected May 2027</span>
+<span class="sb-gpa">GPA 3.969  ·  Expected May 2027</span>
 <div class="sb-links">
 <!-- Profile and document links -->
 <a class="sb-pill" href="mailto:laugi.hemshankar@gmail.com">
@@ -1103,6 +1119,7 @@
 </p>
   <div class="about-cta">
 <a class="cta-btn" href="Laugi_Hemshankar_CV.pdf" rel="noopener" target="_blank">CV</a>
+<a class="cta-btn" href="https://doi.org/10.64898/2026.11.02.763368" rel="noopener" target="_blank">bioRxiv Preprint</a>
 <a class="cta-btn" href="https://mavmatrix.uta.edu/honors_spring2026/14/" rel="noopener" target="_blank">Honors Thesis</a>
 <a class="cta-btn" href="https://scholar.google.com/citations?user=w_nXNIAAAAAJ&amp;hl=en&amp;oi=ao" rel="noopener" target="_blank">Google Scholar</a>
 </div>
@@ -1112,10 +1129,10 @@
 <!-- ── Research snapshot ─────────────────────── -->
 <div aria-label="Research snapshot" class="metrics">
 <div class="metric"><span class="metric-num">2+</span><span class="metric-label">Years of Research</span></div>
-<div class="metric"><span class="metric-num">5+</span><span class="metric-label">Research Experiences</span></div>
-<div class="metric"><span class="metric-num">8+</span><span class="metric-label">Presentations</span></div>
-<div class="metric"><span class="metric-num">3+</span><span class="metric-label">Scholarly Works</span></div>
-<div class="metric"><span class="metric-num">3</span><span class="metric-label">Selected Awards</span></div>
+<div class="metric"><span class="metric-num">6</span><span class="metric-label">Research Experiences</span></div>
+<div class="metric"><span class="metric-num">10</span><span class="metric-label">Presentations</span></div>
+<div class="metric"><span class="metric-num">5</span><span class="metric-label">Scholarly Works</span></div>
+<div class="metric"><span class="metric-num">8</span><span class="metric-label">Awards &amp; Honors</span></div>
 </div>
 
 <section class="section research-overview" id="research-overview" aria-labelledby="themes-title">
@@ -1149,6 +1166,34 @@
 <section class="section" id="news">
 <h2 class="section-label">News</h2>
 <h3 class="news-subheading">Recent Updates</h3><div aria-label="Recent news; scroll for earlier items" class="news news-scroll" id="news-history" tabindex="0" role="region">
+<div class="news-row">
+<span class="news-date">Upcoming</span>
+<span class="news-text">Scientific paper accepted for an <strong>oral presentation</strong> at the <a href="https://www.spr.org/events/spr2027" rel="noopener" target="_blank">Society for Pediatric Radiology (SPR) Annual Meeting</a>, Dallas, TX, May 2027.</span>
+</div>
+<div class="news-row">
+<span class="news-date">Upcoming</span>
+<span class="news-text">Co-authored abstract accepted for an <strong>oral presentation</strong> at the <a href="https://meetings.ams.org/math/jmm2027/meetingapp.cgi/Paper/67874" rel="noopener" target="_blank">Joint Mathematics Meetings (JMM 2027)</a>, Chicago, IL, Jan 2027.</span>
+</div>
+<div class="news-row">
+<span class="news-date">Nov 2026</span>
+<span class="news-text">Selected as <a href="https://www.linkedin.com/posts/utabe_good-morning-all-its-my-pleasure-to-introduce-activity-7523030406988734464-iBCs" rel="noopener" target="_blank"><strong>Student of the Month</strong></a> by the UTA Department of Bioengineering.</span>
+</div>
+<div class="news-row">
+<span class="news-date">Nov 2026</span>
+<span class="news-text">First-author <strong>preprint</strong> posted on <a href="https://doi.org/10.64898/2026.11.02.763368" rel="noopener" target="_blank">bioRxiv</a>; now under review at <em>Alzheimer’s &amp; Dementia: Diagnosis, Assessment &amp; Disease Monitoring</em>.</span>
+</div>
+<div class="news-row">
+<span class="news-date">Nov 2026</span>
+<span class="news-text">Presented an <strong>ePoster</strong> at <a href="https://abrcms.org/" rel="noopener" target="_blank">ABRCMS 2026</a>.</span>
+</div>
+<div class="news-row">
+<span class="news-date">Nov 2026</span>
+<span class="news-text">Presented a <strong>poster</strong> at the <a href="https://cms.utsystem.edu/offices/health-affairs/university-of-texas-systemwide-brain-research-summit-2026" rel="noopener" target="_blank">UT Systemwide Brain Research Summit 2026</a> in Austin, TX.</span>
+</div>
+<div class="news-row">
+<span class="news-date">Oct 2026</span>
+<span class="news-text">Gave a <strong>30-minute oral presentation</strong> at <a href="https://icma2026.umd.edu/" rel="noopener" target="_blank">ICMA-X</a>, University of Maryland, College Park, supported by a UTA Honors College <strong>Special Opportunity Fund</strong> travel grant.</span>
+</div>
 <div class="news-row">
 <span class="news-date">Sep 2026</span>
 <span class="news-text">Paper <strong>accepted</strong> to <a href="https://ml4bmi.xfcui.com/" rel="noopener" target="_blank">IEEE BIBM ML4BMI</a>.</span>
@@ -1196,6 +1241,7 @@
 </div>
 <div class="news-controls"><p class="news-hint" id="news-scroll-hint">Scroll within the updates for earlier news.</p><button class="news-scroll-button" type="button" aria-controls="news-history">Earlier updates <span aria-hidden="true">↓</span></button></div>
 <h3 class="news-subheading" style="margin-top:24px;">Featured News</h3>
+<div class="featured-news-card" style="margin-bottom:12px;"><a class="featured-news-link" href="https://www.linkedin.com/posts/utabe_good-morning-all-its-my-pleasure-to-introduce-activity-7523030406988734464-iBCs" rel="noopener" target="_blank">Selected as Student of the Month by the UTA Department of Bioengineering</a><p>UTA Bioengineering · November 2026</p></div>
 <div class="featured-news-card"><a class="featured-news-link" href="https://www.uta.edu/news/news-releases/2024/09/11/health-informatics-training-takes-center-stage-at-uta" rel="noopener" target="_blank">Health informatics training takes center stage at UTA</a><p>UTA News · September 2024 — feature highlighting my TExBioMed research presentation and participation in the Texas Health Informatics Alliance conference.</p></div>
 </section>
 <!-- ── Publications ───────────────────────────── -->
@@ -1203,9 +1249,17 @@
 <h2 class="section-label">Publications &amp; Manuscripts</h2>
 <div class="pubs">
 <div>
+<span class="vbadge vb-blue">Preprint · Under Review</span>
+<p class="pub-title">Interpretable Machine Learning Links Group-Specific Plasma Proteomics to Regional Structural Neuroimaging in Alzheimer's Disease</p>
+<p class="pub-authors"><span class="pub-me">Laugi, H.</span>, Hosseinzadehketilateh, M., Lee, S., Weisberg, S. M., &amp; Zhu, X.</p>
+<p class="pub-venue">bioRxiv · November 2026 · Under review at Alzheimer’s &amp; Dementia: Diagnosis, Assessment &amp; Disease Monitoring</p>
+<div class="pub-links">
+<a class="pub-link" href="https://doi.org/10.64898/2026.11.02.763368" rel="noopener" target="_blank">Preprint</a>
+</div>
+</div>
+<div>
 <span class="vbadge vb-purple">Honors Thesis · 2026</span>
 <p class="pub-title">Interpretable Machine Learning of Plasma Proteomics Reveals Stage-Specific Signatures Across the Alzheimer's Disease Continuum</p>
-<p class="pub-summary">Examines stage-specific plasma proteomic signatures across the Alzheimer’s disease continuum using interpretable machine learning.</p>
 <p class="pub-authors"><span class="pub-me">Laugi, H.</span>, Hosseinzadehketilateh, M., &amp; Zhu, X.</p>
 <p class="pub-venue">University of Texas at Arlington Honors College · April 2026</p>
 <div class="pub-links">
@@ -1215,15 +1269,19 @@
 <div>
 <span class="vbadge vb-green">Accepted · IEEE BIBM ML4BMI 2026</span>
 <p class="pub-title">Transfer Learning for Alzheimer’s MRI Classification: A Subject-Level Study of ImageNet and RadImageNet Pretraining</p>
-<p class="pub-summary">A subject-level comparison of ImageNet and RadImageNet pretraining for Alzheimer’s MRI classification.</p>
 <p class="pub-authors"><span class="pub-me">Laugi, H.</span>, Tang, H.</p>
 <p class="pub-venue"><a href="https://ml4bmi.xfcui.com/" rel="noopener" target="_blank">IEEE BIBM ML4BMI 2026</a> · Accepted</p>
 </div>
 <div>
 <span class="vbadge vb-grey">Under Review</span>
 <p class="pub-title">DenseNext: Parameter-Efficient Feature Generation through Fixed Spatial Aggregation in Densely Connected Networks</p>
-<p class="pub-summary">Developed a parameter-efficient densely connected neural-network architecture using fixed spatial aggregation; initial experiments achieved DenseNet-comparable performance with ~30% fewer parameters.</p><p class="pub-authors">Tang, H., <span class="pub-me">Laugi, H.</span></p>
+<p class="pub-authors">Tang, H., <span class="pub-me">Laugi, H.</span></p>
 <p class="pub-venue">Independent Research · 2026</p>
+</div>
+<div>
+<span class="vbadge vb-grey">Submitted · DMD 2027</span>
+<p class="pub-title">Handheld Facial Asymmetry Assessment Device</p>
+<p class="pub-venue">Submitted to the Design of Medical Devices (DMD) Conference 2027 · <a href="#projects">See project</a></p>
 </div>
 </div>
 </section>
@@ -1232,15 +1290,31 @@
 <h2 class="section-label">Presentations</h2>
 <div class="pres-list">
 <div>
-<span class="vbadge vb-blue">Poster · Upcoming</span>
+<span class="vbadge vb-warm">Oral · Upcoming</span>
+<p class="pres-title">Diffusion Alterations in Visual-Pathways of Children with Hemiplegic Cerebral Palsy</p>
+<p class="pres-venue"><strong><a href="https://www.spr.org/events/spr2027" rel="noopener" target="_blank">Society for Pediatric Radiology (SPR) Annual Meeting</a></strong> · Dallas, TX · May 2027 · Accepted Scientific Paper</p>
+<details class="presentation-details"><summary>Details<span class="sr-only"> for Diffusion Alterations in Visual-Pathways of Children with Hemiplegic Cerebral Palsy</span></summary>
+<p class="pres-authors">Laugi, H., Shahdadian, S., Bosemani, M., &amp; Papadelis, C.</p>
+</details>
+</div>
+<div>
+<span class="vbadge vb-warm">Oral · Upcoming</span>
+<p class="pres-title">Modeling Multidrug Therapy and Antibiotic Resistance in Cystic Fibrosis Infections</p>
+<p class="pres-venue"><strong><a href="https://meetings.ams.org/math/jmm2027/meetingapp.cgi/Paper/67874" rel="noopener" target="_blank">Joint Mathematics Meetings (JMM 2027)</a></strong>, American Mathematical Society · Chicago, IL · January 2027 · Accepted Abstract</p>
+<details class="presentation-details"><summary>Details<span class="sr-only"> for Modeling Multidrug Therapy and Antibiotic Resistance in Cystic Fibrosis Infections</span></summary>
+<p class="pres-authors">Gallo, E., Earp, K., Laugi, H., et al.</p>
+</details>
+</div>
+<div>
+<span class="vbadge vb-blue">ePoster</span>
 <p class="pres-title">Mechanistic Modeling of Multidrug Antibiotic Resistance in Polymicrobial Coinfection</p>
-<p class="pres-venue"><strong><a href="https://abrcms.org/" rel="noopener" target="_blank">ABRCMS</a></strong> · Seattle, WA · November 18–21, 2026</p>
+<p class="pres-venue"><strong><a href="https://abrcms.org/" rel="noopener" target="_blank">ABRCMS</a></strong> · Seattle, WA · November 2026</p>
 <details class="presentation-details"><summary>Details<span class="sr-only"> for Mechanistic Modeling of Multidrug Antibiotic Resistance in Polymicrobial Coinfection</span></summary>
 <p class="pres-authors">Laugi, H., et al.</p>
 </details>
 </div>
 <div>
-<span class="vbadge vb-blue">Poster · Upcoming</span>
+<span class="vbadge vb-blue">Poster</span>
 <p class="pres-title">From Plasma-Based Classification to Structural Neuroimaging Correlates Across the Alzheimer's Disease Continuum</p>
 <p class="pres-venue"><strong><a href="https://cms.utsystem.edu/offices/health-affairs/university-of-texas-systemwide-brain-research-summit-2026" rel="noopener" target="_blank">UT Systemwide Brain Research Summit 2026</a></strong> · Austin, TX · November 2026</p>
 <details class="presentation-details"><summary>Details<span class="sr-only"> for From Plasma-Based Classification to Structural Neuroimaging Correlates Across the Alzheimer's Disease Continuum</span></summary>
@@ -1303,40 +1377,32 @@
 
 <div class="exp-list journey-exp-list">
 <article id="brain-research">
-<div>
 <div class="exp-header">
 <span class="exp-role">Undergraduate Research Assistant</span>
 <span class="exp-dates">Oct 2025 – Present</span>
 </div>
-<p class="exp-org"><span class="org"><a href="https://brainlab-uta.github.io/BRAIN-Lab/index.html" rel="noopener" target="_blank">BRAIN Lab @ UTA</a></span> · Advisor: Prof. Xi Zhu</p>
-<p class="journey-copy">My current work combines interpretable machine learning, plasma proteomics, and structural MRI to study Alzheimer's disease across multiple clinical stages.</p>
-<p class="research-note research-note-strong">Manuscript in preparation (first author).</p>
-</div>
-
+<p class="exp-org"><span class="org"><a href="https://brainlab-uta.github.io/BRAIN-Lab/index.html" rel="noopener" target="_blank">Biomedical Research in AI &amp; Neuroimaging (BRAIN) Lab @ UTA</a></span> · Advisor: Prof. Xi Zhu</p>
+<p class="journey-copy">Led a plasma proteomics study from research gap identification through biological interpretation. Built a multi-stage Alzheimer's classification pipeline with nested stratified 5×5 cross-validation and covariate adjustment, used SHAP to identify stage-specific signatures linked to immune, metabolic, inflammatory, and vascular pathways, and mapped plasma biomarkers to regional structural MRI volumes.</p>
+<div class="research-metrics"><span class="research-metric">565 ADNI participants</span><span class="research-metric">146 plasma analytes</span><span class="research-metric">AUC up to 0.963</span><span class="research-metric">103 MRI regions</span></div>
+<p class="research-note research-note-strong">First-author preprint on <a href="https://doi.org/10.64898/2026.11.02.763368" rel="noopener" target="_blank">bioRxiv</a> · under review.</p>
 </article>
 <article id="rtg-research">
 <div class="exp-header">
 <span class="exp-role">Undergraduate Researcher</span>
 <span class="exp-dates">Sep 2025 – Present</span>
 </div>
-<p class="exp-org"><span class="org"><a href="https://nsf-rtg.uta.edu/" rel="noopener" target="_blank">NSF Research Training Group in Mathematics for Human Health</a></span> · University of Texas at Arlington</p>
-<p class="journey-copy">Co-developing mechanistic ODE models of multidrug antibiotic resistance in <em>S. aureus</em> and <em>P. aeruginosa</em>, with parameter estimation from experimental data.</p>
+<p class="exp-org"><span class="org"><a href="https://nsf-rtg.uta.edu/" rel="noopener" target="_blank">NSF Research Training Group in Mathematics for Human Health</a></span> · Department of Mathematics, UTA</p>
+<p class="journey-copy">Co-developing an ODE model of multidrug antibiotic resistance in <em>S. aureus</em> and <em>P. aeruginosa</em>, covering spontaneous mutation, back mutation, horizontal gene transfer, and fitness costs. Estimated parameters from experimental growth and mutation-frequency data in MATLAB and calibrated the model to compare treatment schedules on bacterial clearance and resistant populations.</p>
+<p class="research-note research-note-strong">Presented at ICMA-X and ABRCMS · JMM 2027 oral upcoming.</p>
 </article>
-<article>
+<article id="cp-research">
 <div class="exp-header">
-<span class="exp-role">Process Development Intern</span>
-<span class="exp-dates">May – Aug 2026</span>
+<span class="exp-role">Research Volunteer</span>
+<span class="exp-dates">Aug – Dec 2025</span>
 </div>
-<p class="exp-org"><span class="org"><a href="https://www.amgen.com/" rel="noopener" target="_blank">Amgen</a></span> · Thousand Oaks, CA</p>
-<p class="journey-copy">Developed and validated an automated cell-culture scale-up workflow for a clone-screening process.</p>
-</article>
-<article>
-<div class="exp-header">
-<span class="exp-role">Analytical Science Intern</span>
-<span class="exp-dates">May – Aug 2025</span>
-</div>
-<p class="exp-org"><span class="org"><a href="https://www.boehringer-ingelheim.com/" rel="noopener" target="_blank">Boehringer Ingelheim</a></span> · Fremont, CA</p>
-<p class="journey-copy">Worked on analytical characterization of protein charge variants using MauriceFlex icIEF.</p>
+<p class="exp-org"><span class="org"><a href="https://www.cookchildrens.org/services/neurosciences-research/" rel="noopener" target="_blank">Cook Children's Neuroscience Research Center</a></span> · Fort Worth, TX</p>
+<p class="journey-copy">Analyzed cerebral palsy diffusion MRI data using DSI Studio tractography, focusing on fiber-tract reconstruction and structural connectivity. Participated in patient data collection sessions and observed MRI, PET, and MEG acquisition workflows.</p>
+<p class="research-note research-note-strong">Accepted for oral presentation at SPR 2027.</p>
 </article>
 <article id="immunotherapy-research">
 <div class="exp-header">
@@ -1344,26 +1410,37 @@
 <span class="exp-dates">May 2024 – Apr 2025</span>
 </div>
 <p class="exp-org"><span class="org">Cancer Immunotherapy Lab</span> · University of Texas at Arlington</p>
-<p class="journey-copy">Built my experimental foundation through protein expression, purification, and characterization studies alongside molecular, protein, and genetic experiments involving nanobodies, TCR-mimic antibodies, and yeast surface display.</p>
+<p class="journey-copy">Built my experimental foundation through molecular, genetic, and protein studies: nanobody development for immune checkpoint blockade, biochemical assays of TCR-mimic antibody and peptide–MHC interactions, and a yeast surface display model for rapid antibody characterization.</p>
+</article>
+<article>
+<div class="exp-header">
+<span class="exp-role">Process Development Intern</span>
+<span class="exp-dates">May – Aug 2026</span>
+</div>
+<p class="exp-org"><span class="org"><a href="https://www.amgen.com/" rel="noopener" target="_blank">Amgen</a></span> · Thousand Oaks, CA</p>
+<p class="journey-copy">Developed and validated an automated cell-culture scale-up workflow on a liquid handler, optimizing multi-plate sampling and passaging and confirming accuracy and no cross-contamination with automated cell counting and flow cytometry.</p>
+<div class="research-metrics"><span class="research-metric">10× volume throughput</span><span class="research-metric">Up to 50% less manual effort</span><span class="research-metric">3× faster processing</span></div>
+</article>
+<article>
+<div class="exp-header">
+<span class="exp-role">Analytical Science Intern</span>
+<span class="exp-dates">May – Aug 2025</span>
+</div>
+<p class="exp-org"><span class="org"><a href="https://www.boehringer-ingelheim.com/" rel="noopener" target="_blank">Boehringer Ingelheim</a></span> · Fremont, CA</p>
+<p class="journey-copy">Developed a reproducible MauriceFlex icIEF fractionation method for protein charge variants across 17+ experiments and 10+ optimized parameters, and improved the vendor's peak prediction algorithm through empirical data analysis.</p>
+<div class="research-metrics"><span class="research-metric">3× faster method development vs. CEX-HPLC</span><span class="research-metric">45% shorter run time</span><span class="research-metric">25% fewer reagents</span></div>
 </article>
 </div>
 </section>
 <section class="section" id="projects">
 <h2 class="section-label">Projects</h2>
-<div class="proj-grid">
+<div class="proj-grid proj-grid-single">
 <article class="proj-card">
-<img alt="3D facial asymmetry project visualization" class="project-thumb" onerror="this.style.display='none';" src="assets/images/facial-asymmetry.png"/>
+<img alt="3D facial asymmetry project visualization" class="project-thumb" onerror="this.closest('.proj-card').classList.add('no-thumb'); this.style.display='none';" src="assets/images/facial-asymmetry.png"/>
 <p class="proj-tag">Software, UI/UX &amp; Computer Vision Lead</p>
 <h3>Handheld Facial Asymmetry Assessment Device</h3>
-<p>Developing a 3D computer-vision pipeline using depth imaging, point clouds, and facial landmarks for objective and repeatable assessment of facial asymmetry.</p>
+<p>Developing a 3D computer-vision pipeline using OAK-D stereo-depth imaging and point clouds for objective assessment of facial asymmetry, with an interactive interface for real-time visualization of facial landmarks, depth maps, and point clouds. Co-authored a paper submitted to the Design of Medical Devices (DMD) Conference 2027.</p>
 <p class="proj-dates">Aug 2026 – Present</p>
-</article>
-<article class="proj-card">
-<img alt="Diffusion MRI and tractography visualization from cerebral palsy project" class="project-thumb" onerror="this.style.display='none';" src="assets/images/cerebral-palsy-mri.png"/>
-<p class="proj-tag">Neuroimaging Research</p>
-<h3>Cerebral Palsy Diffusion MRI &amp; Tractography</h3>
-<p>Analyzed diffusion MRI data using DSI Studio tractography, focusing on fiber-tract reconstruction and structural connectivity in cerebral palsy, while gaining exposure to clinical neuroimaging data collection.</p>
-<p class="proj-dates"><a href="https://www.cookchildrens.org/services/neurosciences-research/" rel="noopener" target="_blank">Cook Children's Neuroscience Research Center</a> · 2025</p>
 </article>
 </div>
 </section>
@@ -1377,7 +1454,7 @@
 <span class="teach-dates">Aug – Dec 2025</span>
 </div>
 <p class="teach-org">Department of Physics · University of Texas at Arlington</p>
-<p>Provided individual and group tutoring in calculus-based physics.</p>
+<p>Tutored undergraduate students in calculus-based Physics I and II for 12 hours weekly, adapting instruction to individual needs.</p>
 </article>
 <article class="teach-card">
 <div class="teach-header">
@@ -1401,7 +1478,15 @@
 <!-- ── Awards ──────────────────────────────────── -->
 <section class="section" id="awards">
 <h2 class="section-label">Selected Awards</h2>
-<div class="award-grid"><article class="award-card"><div class="award-image-wrap"><img alt="Potvin Outstanding Bioengineering Student Award" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" src="assets/images/potvin-award.jpg"/><div class="award-image-fallback" style="display:none;">Add image: potvin-award.png</div></div><div class="award-card-copy"><p class="award-card-date">Apr 2025</p><p class="award-name">Alfred R. &amp; Janet H. Potvin Outstanding Bioengineering Student Award</p><p class="award-org">UTA Bioengineering Department</p></div></article><article class="award-card"><div class="award-image-wrap"><img alt="UTA Innovation Day award" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" src="assets/images/innovation-day-award.jpg"/><div class="award-image-fallback" style="display:none;">Add image: innovation-day-award.png</div></div><div class="award-card-copy"><p class="award-card-date">Apr 2025</p><p class="award-name">3rd Place — Poster Presentation</p><p class="award-org">UTA College of Engineering Innovation Day</p></div></article><article class="award-card"><div class="award-image-wrap"><img alt="TExBioMed research presentation award" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" src="assets/images/texbiomed-award.png"/><div class="award-image-fallback" style="display:none;">Add image: texbiomed-award.png</div></div><div class="award-card-copy"><p class="award-card-date">Aug 2024</p><p class="award-name">2nd Place — Research Presentation</p><p class="award-org">TExBioMed 2024 Competition</p></div></article></div>
+<div class="award-grid"><article class="award-card"><div class="award-image-wrap"><img alt="Potvin Outstanding Bioengineering Student Award" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" src="assets/images/potvin-award.jpg"/><div class="award-image-fallback" style="display:none;">Add image: potvin-award.png</div></div><div class="award-card-copy"><p class="award-card-date">Apr 2025</p><p class="award-name">Alfred R. &amp; Janet H. Potvin Outstanding Bioengineering Student Award</p><p class="award-org">UTA Bioengineering Department</p></div></article><article class="award-card"><div class="award-image-wrap"><img alt="UTA Innovation Day award" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" src="assets/images/innovation-day-award.jpg"/><div class="award-image-fallback" style="display:none;">Add image: innovation-day-award.png</div></div><div class="award-card-copy"><p class="award-card-date">Apr 2025</p><p class="award-name">3rd Place — Poster Presentation</p><p class="award-org">UTA College of Engineering Innovation Day · 57 undergraduate projects showcased</p></div></article><article class="award-card"><div class="award-image-wrap"><img alt="TExBioMed research presentation award" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" src="assets/images/texbiomed-award.png"/><div class="award-image-fallback" style="display:none;">Add image: texbiomed-award.png</div></div><div class="award-card-copy"><p class="award-card-date">Aug 2024</p><p class="award-name">2nd Place — Research Presentation</p><p class="award-org">TExBioMed 2024 Competition (15 interns) · Full sponsorship to present at THIA 2024</p></div></article></div>
+<h3 class="news-subheading honors-heading">Scholarships, Grants &amp; Honors</h3>
+<div class="honors-list">
+<div class="honors-row"><span class="award-yr">2026 – 2027</span><div><p class="award-name">Carolyn A. Barros Founding Dean Endowed Scholarship</p><p class="award-org">UTA Honors College</p></div></div>
+<div class="honors-row"><span class="award-yr">Oct 2026</span><div><p class="award-name">Honors College Special Opportunity Fund</p><p class="award-org">UTA Honors College · Conference travel grant for ICMA-X 2026</p></div></div>
+<div class="honors-row"><span class="award-yr">2025 – 2026</span><div><p class="award-name">Dana Dunn Scholarship for Service Learning</p><p class="award-org">UTA Honors College</p></div></div>
+<div class="honors-row"><span class="award-yr">Fall 2025 – Spring 2026</span><div><p class="award-name">President’s List</p><p class="award-org">University of Texas at Arlington</p></div></div>
+<div class="honors-row"><span class="award-yr">Fall 2024 – Spring 2026</span><div><p class="award-name">Dean’s List</p><p class="award-org">UTA College of Engineering</p></div></div>
+</div>
 </section>
 <!-- ── Leadership ───────────────────────────────── -->
 <section class="section" id="leadership">
@@ -1414,8 +1499,8 @@
 </div>
 <p class="lead-org"><a href="https://www.embs.org/" rel="noopener" target="_blank">IEEE Engineering in Medicine and Biology Society (EMBS)</a> — UTA Chapter</p>
 <ul class="lead-bullets">
-<li>Helped build an interdisciplinary executive board for UTA's first IEEE EMBS student chapter.</li>
-<li>Organize research, technical, and professional-development activities and help connect students with faculty and biomedical opportunities.</li>
+<li>Co-founded UTA's first IEEE EMBS student chapter, securing organizational approval and building a 9-member interdisciplinary executive board.</li>
+<li>Lead technical and professional-development initiatives, including bioinformatics workshops and biomedical industry and lab tours for 20+ students.</li>
 </ul>
 </div>
 <a aria-label="IEEE Engineering in Medicine and Biology Society" class="embs-logo-link" href="https://www.embs.org/" rel="noopener" target="_blank">
